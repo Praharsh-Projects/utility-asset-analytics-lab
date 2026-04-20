@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <rect width="1200" height="720" fill="#f6f7f9"/>
+  <rect x="40" y="32" width="1120" height="56" rx="10" fill="#16324f"/>
+  <text x="70" y="67" font-family="Arial, sans-serif" font-size="28" fill="#ffffff">Utility Asset Analytics Lab</text>
+  <rect x="40" y="120" width="340" height="110" rx="12" fill="#ffffff" stroke="#d8dee6"/>
+  <rect x="430" y="120" width="340" height="110" rx="12" fill="#ffffff" stroke="#d8dee6"/>
+  <rect x="820" y="120" width="340" height="110" rx="12" fill="#ffffff" stroke="#d8dee6"/>
+  <text x="70" y="160" font-family="Arial, sans-serif" font-size="18" fill="#5c6672">Assets monitored</text>
+  <text x="70" y="205" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#16324f">5</text>
+  <text x="460" y="160" font-family="Arial, sans-serif" font-size="18" fill="#5c6672">Average health index</text>
+  <text x="460" y="205" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#16324f">50.6</text>
+  <text x="850" y="160" font-family="Arial, sans-serif" font-size="18" fill="#5c6672">Critical / high assets</text>
+  <text x="850" y="205" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#16324f">3</text>
+  <rect x="40" y="270" width="1120" height="180" rx="12" fill="#ffffff" stroke="#d8dee6"/>
+  <text x="65" y="305" font-family="Arial, sans-serif" font-size="22" fill="#16324f">Asset Risk Overview</text>
+  <text x="65" y="345" font-family="Arial, sans-serif" font-size="16" fill="#5c6672">REG-101   regulator_station   Turin   critical   100.0   0.0   P1</text>
+  <text x="65" y="380" font-family="Arial, sans-serif" font-size="16" fill="#5c6672">PMP-310   pumping_station     Naples  critical   100.0   0.0   P1</text>
+  <text x="65" y="415" font-family="Arial, sans-serif" font-size="16" fill="#5c6672">REG-102   regulator_station   Genoa   medium      43.5  56.5   P3</text>
+  <rect x="40" y="485" width="700" height="190" rx="12" fill="#ffffff" stroke="#d8dee6"/>
+  <text x="65" y="520" font-family="Arial, sans-serif" font-size="22" fill="#16324f">Recommendation Queue</text>
+  <text x="65" y="560" font-family="Arial, sans-serif" font-size="16" fill="#5c6672">REG-101: dispatch inspection within 24 hours</text>
+  <text x="65" y="592" font-family="Arial, sans-serif" font-size="16" fill="#5c6672">PMP-310: dispatch inspection within 24 hours</text>
+  <text x="65" y="624" font-family="Arial, sans-serif" font-size="16" fill="#5c6672">REG-102: increase monitoring cadence</text>
+  <rect x="780" y="485" width="380" height="190" rx="12" fill="#ffffff" stroke="#d8dee6"/>
+  <text x="805" y="520" font-family="Arial, sans-serif" font-size="22" fill="#16324f">Health Distribution</text>
+  <rect x="830" y="620" width="40" height="28" fill="#16324f"/>
+  <rect x="900" y="560" width="40" height="88" fill="#335c81"/>
+  <rect x="970" y="640" width="40" height="8" fill="#8fb8de"/>
+  <rect x="1040" y="620" width="40" height="28" fill="#5b84b1"/>
+</svg>

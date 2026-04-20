@@ -1,0 +1,23 @@
+[
+  {
+    "asset_id": "REG-102",
+    "priority": "P1",
+    "action": "dispatch inspection within 24 hours",
+    "rationale": "Multiple telemetry indicators breached critical thresholds and warrant immediate field verification.",
+    "severity": "critical"
+  },
+  {
+    "asset_id": "REG-101",
+    "priority": "P1",
+    "action": "dispatch inspection within 24 hours",
+    "rationale": "Multiple telemetry indicators breached critical thresholds and warrant immediate field verification.",
+    "severity": "critical"
+  },
+  {
+    "asset_id": "PMP-310",
+    "priority": "P1",
+    "action": "dispatch inspection within 24 hours",
+    "rationale": "Multiple telemetry indicators breached critical thresholds and warrant immediate field verification.",
+    "severity": "critical"
+  }
+]

@@ -1,0 +1,6 @@
+asset_id,asset_type,location,installation_year,criticality
+REG-101,regulator_station,Turin,2015,5
+REG-102,regulator_station,Genoa,2018,4
+VAL-210,valve_cluster,Palermo,2012,3
+PMP-310,pumping_station,Naples,2011,5
+SNS-410,sensor_hub,Bari,2020,2
